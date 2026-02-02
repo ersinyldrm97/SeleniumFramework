@@ -1,0 +1,440 @@
+2026-01-11 14:14:32 [main] INFO  Log - Starting WebDriver...
+2026-01-11 14:14:33 [main] INFO  Log - Navigating to URL...
+2026-01-11 14:14:35 [main] INFO  Log - Starting login test
+2026-01-11 14:14:35 [main] INFO  Log - adding credential
+2026-01-11 14:14:35 [main] INFO  Log - Clicking login button
+2026-01-11 14:14:37 [main] INFO  Log - Verifying page title
+2026-01-11 14:14:37 [main] INFO  Log - Closing 
+2026-01-11 14:15:17 [main] INFO  Log - Starting WebDriver...
+2026-01-11 14:15:18 [main] INFO  Log - Navigating to URL...
+2026-01-11 14:15:19 [main] INFO  Log - Starting login test
+2026-01-11 14:15:19 [main] INFO  Log - adding credential
+2026-01-11 14:15:19 [main] INFO  Log - Clicking login button
+2026-01-11 14:15:20 [main] INFO  Log - Verifying page title
+2026-01-11 14:15:20 [main] INFO  Log - Closing 
+2026-01-11 14:18:54 [main] INFO  Log - Starting WebDriver...
+2026-01-11 14:18:56 [main] INFO  Log - Navigating to URL...
+2026-01-11 14:18:57 [main] INFO  Log - Starting login test
+2026-01-11 14:18:57 [main] INFO  Log - adding credential
+2026-01-11 14:18:57 [main] INFO  Log - Clicking login button
+2026-01-11 14:18:59 [main] INFO  Log - Verifying page title
+2026-01-11 14:18:59 [main] INFO  Log - Closing 
+2026-01-11 14:55:41 [main] INFO  Log - Starting WebDriver...
+2026-01-11 14:55:42 [main] INFO  Log - Navigating to URL...
+2026-01-11 14:55:44 [main] INFO  Log - Starting login test
+2026-01-11 14:55:44 [main] INFO  Log - adding credential
+2026-01-11 14:55:44 [main] INFO  Log - Clicking login button
+2026-01-11 14:55:45 [main] INFO  Log - Verifying page title from log info
+2026-01-11 14:55:45 [main] INFO  Log - Login test completed
+2026-01-11 14:55:45 [main] INFO  Log - Closing 
+2026-01-11 15:09:19 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:09:24 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:09:26 [main] INFO  Log - Starting login test
+2026-01-11 15:09:26 [main] INFO  Log - adding credential
+2026-01-11 15:09:26 [main] INFO  Log - Clicking login button
+2026-01-11 15:09:28 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:09:28 [main] INFO  Log - Login test completed
+2026-01-11 15:09:28 [main] INFO  Log - Closing 
+2026-01-11 15:10:22 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:10:23 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:10:24 [main] INFO  Log - Starting login test
+2026-01-11 15:10:24 [main] INFO  Log - adding credential
+2026-01-11 15:10:25 [main] INFO  Log - Clicking login button
+2026-01-11 15:10:25 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:10:27 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:10:27 [main] INFO  Log - Login test completed
+2026-01-11 15:10:27 [main] INFO  Log - Closing 
+2026-01-11 15:10:27 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:10:28 [main] INFO  Log - Starting login test
+2026-01-11 15:10:28 [main] INFO  Log - adding credential
+2026-01-11 15:10:28 [main] INFO  Log - Clicking login button
+2026-01-11 15:10:29 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:10:29 [main] INFO  Log - Login test completed
+2026-01-11 15:10:29 [main] INFO  Log - Closing 
+2026-01-11 15:12:23 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:12:24 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:12:25 [main] INFO  Log - Starting login test
+2026-01-11 15:12:25 [main] INFO  Log - adding credential
+2026-01-11 15:12:25 [main] INFO  Log - Clicking login button
+2026-01-11 15:12:27 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:12:27 [main] INFO  Log - Login test completed
+2026-01-11 15:12:27 [main] INFO  Log - Closing 
+2026-01-11 15:14:14 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:14:15 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:14:16 [main] INFO  Log - Starting login test
+2026-01-11 15:14:16 [main] INFO  Log - adding credential
+2026-01-11 15:14:16 [main] INFO  Log - Clicking login button
+2026-01-11 15:14:18 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:14:18 [main] INFO  Log - Login test completed
+2026-01-11 15:14:18 [main] INFO  Log - Closing 
+2026-01-11 15:15:10 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:15:11 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:15:13 [main] INFO  Log - Starting login test
+2026-01-11 15:15:13 [main] INFO  Log - adding credential
+2026-01-11 15:15:13 [main] INFO  Log - Clicking login button
+2026-01-11 15:15:14 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:15:14 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:15:14 [main] INFO  Log - Login test completed
+2026-01-11 15:15:14 [main] INFO  Log - Closing 
+2026-01-11 15:15:15 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:15:16 [main] INFO  Log - Starting login test
+2026-01-11 15:15:16 [main] INFO  Log - adding credential
+2026-01-11 15:15:16 [main] INFO  Log - Clicking login button
+2026-01-11 15:15:18 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:15:18 [main] INFO  Log - Login test completed
+2026-01-11 15:15:18 [main] INFO  Log - Closing 
+2026-01-11 15:17:43 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:17:44 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:17:45 [main] INFO  Log - Starting login test
+2026-01-11 15:17:45 [main] INFO  Log - adding credential
+2026-01-11 15:17:46 [main] INFO  Log - Clicking login button
+2026-01-11 15:17:47 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:17:47 [main] INFO  Log - Login test completed
+2026-01-11 15:17:47 [main] INFO  Log - Closing 
+2026-01-11 15:18:31 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:18:32 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:18:33 [main] INFO  Log - Starting login test
+2026-01-11 15:18:33 [main] INFO  Log - adding credential
+2026-01-11 15:18:33 [main] INFO  Log - Clicking login button
+2026-01-11 15:18:35 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:18:35 [main] INFO  Log - Login test completed
+2026-01-11 15:18:35 [main] INFO  Log - Closing 
+2026-01-11 15:34:38 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:34:39 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:34:40 [main] INFO  Log - Starting login test
+2026-01-11 15:34:40 [main] INFO  Log - adding credential
+2026-01-11 15:34:40 [main] INFO  Log - Clicking login button
+2026-01-11 15:34:42 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:34:42 [main] INFO  Log - Closing 
+2026-01-11 15:38:04 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:38:05 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:38:06 [main] INFO  Log - Starting login test
+2026-01-11 15:38:06 [main] INFO  Log - adding credential
+2026-01-11 15:38:06 [main] INFO  Log - Clicking login button
+2026-01-11 15:38:06 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:38:06 [main] INFO  Log - Closing 
+2026-01-11 15:38:07 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:38:07 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:38:08 [main] INFO  Log - Starting login test
+2026-01-11 15:38:08 [main] INFO  Log - adding credential
+2026-01-11 15:38:09 [main] INFO  Log - Clicking login button
+2026-01-11 15:38:10 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:38:10 [main] INFO  Log - Login test completed
+2026-01-11 15:38:10 [main] INFO  Log - Closing 
+2026-01-11 15:38:36 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:38:37 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:38:39 [main] INFO  Log - Starting login test
+2026-01-11 15:38:39 [main] INFO  Log - adding credential
+2026-01-11 15:38:39 [main] INFO  Log - Clicking login button
+2026-01-11 15:38:39 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:38:40 [main] INFO  Log - Closing 
+2026-01-11 15:38:40 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:38:41 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:38:42 [main] INFO  Log - Starting login test
+2026-01-11 15:38:42 [main] INFO  Log - adding credential
+2026-01-11 15:38:42 [main] INFO  Log - Clicking login button
+2026-01-11 15:38:43 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:38:43 [main] INFO  Log - Login test completed
+2026-01-11 15:38:43 [main] INFO  Log - Closing 
+2026-01-11 15:40:00 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:40:01 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:40:02 [main] INFO  Log - Starting login test
+2026-01-11 15:40:02 [main] INFO  Log - adding credential
+2026-01-11 15:40:03 [main] INFO  Log - Clicking login button
+2026-01-11 15:40:03 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:40:03 [main] INFO  Log - Closing 
+2026-01-11 15:40:04 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:40:04 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:40:04 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:40:05 [main] INFO  Log - Starting login test
+2026-01-11 15:40:05 [main] INFO  Log - adding credential
+2026-01-11 15:40:05 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:40:06 [main] INFO  Log - Clicking login button
+2026-01-11 15:40:06 [main] INFO  Log - Starting login test
+2026-01-11 15:40:06 [main] INFO  Log - adding credential
+2026-01-11 15:40:07 [main] INFO  Log - Clicking login button
+2026-01-11 15:40:07 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:40:07 [main] INFO  Log - Closing 
+2026-01-11 15:40:07 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:40:07 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:40:07 [main] INFO  Log - Login test completed
+2026-01-11 15:40:07 [main] INFO  Log - Closing 
+2026-01-11 15:40:08 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:40:09 [main] INFO  Log - Starting login test
+2026-01-11 15:40:09 [main] INFO  Log - adding credential
+2026-01-11 15:40:09 [main] INFO  Log - Clicking login button
+2026-01-11 15:40:11 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:40:11 [main] INFO  Log - Login test completed
+2026-01-11 15:40:11 [main] INFO  Log - Closing 
+2026-01-11 15:40:25 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:40:26 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:40:27 [main] INFO  Log - Starting login test
+2026-01-11 15:40:27 [main] INFO  Log - adding credential
+2026-01-11 15:40:27 [main] INFO  Log - Clicking login button
+2026-01-11 15:40:28 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:40:28 [main] INFO  Log - Closing 
+2026-01-11 15:40:28 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:40:29 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:40:30 [main] INFO  Log - Starting login test
+2026-01-11 15:40:30 [main] INFO  Log - adding credential
+2026-01-11 15:40:31 [main] INFO  Log - Clicking login button
+2026-01-11 15:40:32 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:40:32 [main] INFO  Log - Login test completed
+2026-01-11 15:40:32 [main] INFO  Log - Closing 
+2026-01-11 15:43:25 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:43:27 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:43:28 [main] INFO  Log - Starting login test
+2026-01-11 15:43:28 [main] INFO  Log - adding credential
+2026-01-11 15:43:28 [main] INFO  Log - Clicking login button
+2026-01-11 15:43:28 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:43:28 [main] INFO  Log - Closing 
+2026-01-11 15:43:29 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:43:29 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:43:31 [main] INFO  Log - Starting login test
+2026-01-11 15:43:31 [main] INFO  Log - adding credential
+2026-01-11 15:43:31 [main] INFO  Log - Clicking login button
+2026-01-11 15:43:33 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:43:33 [main] INFO  Log - Login test completed
+2026-01-11 15:43:33 [main] INFO  Log - Closing 
+2026-01-11 15:45:07 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:45:08 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:45:09 [main] INFO  Log - Starting login test
+2026-01-11 15:45:09 [main] INFO  Log - adding credential
+2026-01-11 15:45:09 [main] INFO  Log - Clicking login button
+2026-01-11 15:45:10 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:45:10 [main] INFO  Log - Closing 
+2026-01-11 15:45:10 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:45:11 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:45:12 [main] INFO  Log - Starting login test
+2026-01-11 15:45:12 [main] INFO  Log - adding credential
+2026-01-11 15:45:12 [main] INFO  Log - Clicking login button
+2026-01-11 15:45:14 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:45:14 [main] INFO  Log - Closing 
+2026-01-11 15:47:39 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:47:40 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:47:41 [main] INFO  Log - Starting login test
+2026-01-11 15:47:41 [main] INFO  Log - adding credential
+2026-01-11 15:47:41 [main] INFO  Log - Clicking login button
+2026-01-11 15:47:42 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:47:42 [main] INFO  Log - Closing 
+2026-01-11 15:47:42 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:47:43 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:47:44 [main] INFO  Log - Starting login test
+2026-01-11 15:47:44 [main] INFO  Log - adding credential
+2026-01-11 15:47:44 [main] INFO  Log - Clicking login button
+2026-01-11 15:47:46 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:47:46 [main] INFO  Log - Closing 
+2026-01-11 15:57:54 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:57:56 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:57:57 [main] INFO  Log - Starting login test
+2026-01-11 15:57:57 [main] INFO  Log - adding credential
+2026-01-11 15:57:57 [main] INFO  Log - Clicking login button
+2026-01-11 15:57:59 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:57:59 [main] INFO  Log - Closing 
+2026-01-11 15:59:12 [main] INFO  Log - Starting WebDriver...
+2026-01-11 15:59:13 [main] INFO  Log - Navigating to URL...
+2026-01-11 15:59:14 [main] INFO  Log - Starting login test
+2026-01-11 15:59:14 [main] INFO  Log - adding credential
+2026-01-11 15:59:14 [main] INFO  Log - Clicking login button
+2026-01-11 15:59:16 [main] INFO  Log - Verifying page title from log info
+2026-01-11 15:59:16 [main] INFO  Log - Closing 
+2026-01-11 16:00:32 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:00:33 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:00:34 [main] INFO  Log - Starting login test
+2026-01-11 16:00:34 [main] INFO  Log - adding credential
+2026-01-11 16:00:34 [main] INFO  Log - Clicking login button
+2026-01-11 16:00:36 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:00:36 [main] INFO  Log - Closing 
+2026-01-11 16:01:17 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:01:19 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:01:20 [main] INFO  Log - Starting login test
+2026-01-11 16:01:20 [main] INFO  Log - adding credential
+2026-01-11 16:01:20 [main] INFO  Log - Clicking login button
+2026-01-11 16:01:20 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:01:20 [main] INFO  Log - Closing 
+2026-01-11 16:01:20 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:01:21 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:01:22 [main] INFO  Log - Starting login test
+2026-01-11 16:01:22 [main] INFO  Log - adding credential
+2026-01-11 16:01:23 [main] INFO  Log - Clicking login button
+2026-01-11 16:01:24 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:01:25 [main] INFO  Log - Closing 
+2026-01-11 16:04:55 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:04:56 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:04:57 [main] INFO  Log - Starting login test
+2026-01-11 16:04:57 [main] INFO  Log - adding credential
+2026-01-11 16:04:57 [main] INFO  Log - Clicking login button
+2026-01-11 16:04:57 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:04:58 [main] INFO  Log - Closing 
+2026-01-11 16:04:58 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:04:59 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:05:00 [main] INFO  Log - Starting login test
+2026-01-11 16:05:00 [main] INFO  Log - adding credential
+2026-01-11 16:05:00 [main] INFO  Log - Clicking login button
+2026-01-11 16:05:02 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:05:02 [main] INFO  Log - Login test completed
+2026-01-11 16:05:02 [main] INFO  Log - Closing 
+2026-01-11 16:16:52 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:16:59 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:17:01 [main] INFO  Log - Starting login test
+2026-01-11 16:17:01 [main] INFO  Log - adding credential
+2026-01-11 16:17:01 [main] INFO  Log - Clicking login button
+2026-01-11 16:17:01 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:17:01 [main] INFO  Log - Closing 
+2026-01-11 16:17:01 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:17:02 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:17:04 [main] INFO  Log - Starting login test
+2026-01-11 16:17:04 [main] INFO  Log - adding credential
+2026-01-11 16:17:04 [main] INFO  Log - Clicking login button
+2026-01-11 16:17:06 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:17:06 [main] INFO  Log - Login test completed
+2026-01-11 16:17:06 [main] INFO  Log - Closing 
+2026-01-11 16:18:13 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:18:14 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:18:15 [main] INFO  Log - Starting login test
+2026-01-11 16:18:15 [main] INFO  Log - adding credential
+2026-01-11 16:18:15 [main] INFO  Log - Clicking login button
+2026-01-11 16:18:16 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:18:16 [main] INFO  Log - Closing 
+2026-01-11 16:18:16 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:18:17 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:18:18 [main] INFO  Log - Starting login test
+2026-01-11 16:18:18 [main] INFO  Log - adding credential
+2026-01-11 16:18:19 [main] INFO  Log - Clicking login button
+2026-01-11 16:18:20 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:18:20 [main] INFO  Log - Login test completed
+2026-01-11 16:18:20 [main] INFO  Log - Closing 
+2026-01-11 16:20:50 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:20:51 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:20:53 [main] INFO  Log - Starting login test
+2026-01-11 16:20:53 [main] INFO  Log - adding credential
+2026-01-11 16:20:53 [main] INFO  Log - Clicking login button
+2026-01-11 16:20:55 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:20:55 [main] INFO  Log - Login test completed
+2026-01-11 16:20:55 [main] INFO  Log - Closing 
+2026-01-11 16:20:55 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:20:56 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:20:57 [main] INFO  Log - Starting login test
+2026-01-11 16:20:57 [main] INFO  Log - adding credential
+2026-01-11 16:20:58 [main] INFO  Log - Clicking login button
+2026-01-11 16:20:58 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:20:58 [main] INFO  Log - Closing 
+2026-01-11 16:21:52 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:21:53 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:21:54 [main] INFO  Log - Starting login test
+2026-01-11 16:21:54 [main] INFO  Log - adding credential
+2026-01-11 16:21:54 [main] INFO  Log - Clicking login button
+2026-01-11 16:21:57 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:21:57 [main] INFO  Log - Login test completed
+2026-01-11 16:21:57 [main] INFO  Log - Closing 
+2026-01-11 16:21:57 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:21:58 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:21:59 [main] INFO  Log - Starting login test
+2026-01-11 16:21:59 [main] INFO  Log - adding credential
+2026-01-11 16:21:59 [main] INFO  Log - Clicking login button
+2026-01-11 16:22:00 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:22:00 [main] INFO  Log - Closing 
+2026-01-11 16:27:14 [main] INFO  Log - Clicking login button
+2026-01-11 16:27:18 [main] INFO  Log - Clicking login button
+2026-01-11 16:29:11 [main] INFO  Log - Starting login test
+2026-01-11 16:29:11 [main] INFO  Log - adding credential
+2026-01-11 16:29:12 [main] INFO  Log - Clicking login button
+2026-01-11 16:29:13 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:29:13 [main] INFO  Log - Login test completed
+2026-01-11 16:29:16 [main] INFO  Log - Starting login test
+2026-01-11 16:29:16 [main] INFO  Log - adding credential
+2026-01-11 16:29:16 [main] INFO  Log - Clicking login button
+2026-01-11 16:29:16 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:35:28 [main] INFO  Log - Starting login test
+2026-01-11 16:35:28 [main] INFO  Log - adding credential
+2026-01-11 16:35:29 [main] INFO  Log - Clicking login button
+2026-01-11 16:36:18 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:36:18 [main] INFO  Log - Login test completed
+2026-01-11 16:36:53 [main] INFO  Log - Starting login test
+2026-01-11 16:36:53 [main] INFO  Log - adding credential
+2026-01-11 16:36:53 [main] INFO  Log - Clicking login button
+2026-01-11 16:36:56 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:39:38 [main] INFO  Log - Starting login test
+2026-01-11 16:39:38 [main] INFO  Log - adding credential
+2026-01-11 16:39:38 [main] INFO  Log - Clicking login button
+2026-01-11 16:39:39 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:39:39 [main] INFO  Log - Login test completed
+2026-01-11 16:39:41 [main] INFO  Log - Starting login test
+2026-01-11 16:39:41 [main] INFO  Log - adding credential
+2026-01-11 16:39:41 [main] INFO  Log - Clicking login button
+2026-01-11 16:39:42 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:39:53 [main] INFO  Log - Starting login test
+2026-01-11 16:39:53 [main] INFO  Log - adding credential
+2026-01-11 16:39:53 [main] INFO  Log - Clicking login button
+2026-01-11 16:39:54 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:39:54 [main] INFO  Log - Login test completed
+2026-01-11 16:39:57 [main] INFO  Log - Starting login test
+2026-01-11 16:39:57 [main] INFO  Log - adding credential
+2026-01-11 16:39:57 [main] INFO  Log - Clicking login button
+2026-01-11 16:39:57 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:43:14 [main] INFO  Log - Starting login test
+2026-01-11 16:43:14 [main] INFO  Log - adding credential
+2026-01-11 16:43:15 [main] INFO  Log - Clicking login button
+2026-01-11 16:43:16 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:43:16 [main] INFO  Log - Login test completed
+2026-01-11 16:43:19 [main] INFO  Log - Starting login test
+2026-01-11 16:43:19 [main] INFO  Log - adding credential
+2026-01-11 16:43:19 [main] INFO  Log - Clicking login button
+2026-01-11 16:43:19 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:50:03 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:50:04 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:50:05 [main] INFO  Log - Starting login test
+2026-01-11 16:50:05 [main] INFO  Log - adding credential
+2026-01-11 16:50:05 [main] INFO  Log - Clicking login button
+2026-01-11 16:50:07 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:50:07 [main] INFO  Log - Closing 
+2026-01-11 16:53:20 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:53:21 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:53:22 [main] INFO  Log - Starting login test
+2026-01-11 16:53:22 [main] INFO  Log - adding credential
+2026-01-11 16:53:22 [main] INFO  Log - Clicking login button
+2026-01-11 16:53:24 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:55:37 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:55:39 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:55:40 [main] INFO  Log - Starting login test
+2026-01-11 16:55:40 [main] INFO  Log - adding credential
+2026-01-11 16:55:40 [main] INFO  Log - Clicking login button
+2026-01-11 16:55:42 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:55:42 [main] INFO  Log - Closing 
+2026-01-11 16:56:34 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:56:35 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:56:36 [main] INFO  Log - Starting login test
+2026-01-11 16:56:36 [main] INFO  Log - adding credential
+2026-01-11 16:56:36 [main] INFO  Log - Clicking login button
+2026-01-11 16:56:38 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:56:38 [main] INFO  Log - Closing 
+2026-01-11 16:59:01 [main] INFO  Log - Starting WebDriver...
+2026-01-11 16:59:02 [main] INFO  Log - Navigating to URL...
+2026-01-11 16:59:04 [main] INFO  Log - Starting login test
+2026-01-11 16:59:04 [main] INFO  Log - adding credential
+2026-01-11 16:59:04 [main] INFO  Log - Clicking login button
+2026-01-11 16:59:06 [main] INFO  Log - Verifying page title from log info
+2026-01-11 16:59:06 [main] INFO  Log - Closing 
+2026-01-11 17:14:04 [main] INFO  Log - Starting WebDriver...
+2026-01-11 17:14:05 [main] INFO  Log - Navigating to URL...
+2026-01-11 17:14:06 [main] INFO  Log - Starting login test
+2026-01-11 17:14:06 [main] INFO  Log - adding credential
+2026-01-11 17:14:07 [main] INFO  Log - Clicking login button
+2026-01-11 17:14:09 [main] INFO  Log - Verifying page title from log info
+2026-01-11 17:14:09 [main] INFO  Log - Closing 
+2026-01-11 17:15:10 [main] INFO  Log - Starting WebDriver...
+2026-01-11 17:15:11 [main] INFO  Log - Navigating to URL...
+2026-01-11 17:15:13 [main] INFO  Log - Starting login test
+2026-01-11 17:15:13 [main] INFO  Log - adding credential
+2026-01-11 17:15:13 [main] INFO  Log - Clicking login button
+2026-01-11 17:15:15 [main] INFO  Log - Verifying page title from log info
+2026-01-11 17:15:15 [main] INFO  Log - Login test completed
+2026-01-11 17:15:15 [main] INFO  Log - Closing 
+2026-01-11 17:19:24 [main] INFO  Log - Starting WebDriver...
+2026-01-11 17:19:27 [main] INFO  Log - Navigating to URL...
+2026-01-11 17:19:29 [main] INFO  Log - Starting login test
+2026-01-11 17:19:29 [main] INFO  Log - adding credential
+2026-01-11 17:19:29 [main] INFO  Log - Clicking login button
+2026-01-11 17:19:31 [main] INFO  Log - Verifying page title from log info
+2026-01-11 17:19:31 [main] INFO  Log - Login test completed
+2026-01-11 17:19:31 [main] INFO  Log - Closing 

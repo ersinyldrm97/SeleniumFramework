@@ -1,0 +1,6 @@
+com\selenium\framework\utils\ExcelUtils.class
+com\selenium\framework\utils\Log.class
+com\selenium\framework\Main.class
+com\selenium\framework\pages\LoginPage.class
+com\selenium\framework\utils\ExtentReportManager.class
+com\selenium\framework\base\BaseTest.class

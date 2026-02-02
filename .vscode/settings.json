@@ -1,0 +1,7 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.test.defaultConfig": "maven",
+  "java.test.runMode": "manual",
+  "java.debug.settings.onBuildFailureProceed": true
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TestNGTest-a198e715-3085-490e-90a5-15aa3b0bb1c9"
+           tests="1"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="1,653">
+    <properties></properties>
+
+
+
+            <testcase
+                name="testValidLogin"
+                time="1,653"
+                classname="LoginTest">
+            </testcase>
+</testsuite>
